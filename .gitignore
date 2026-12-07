@@ -228,4 +228,4 @@ __pycache__/
 venv/
 .env
 *.txt
-
+*.png
