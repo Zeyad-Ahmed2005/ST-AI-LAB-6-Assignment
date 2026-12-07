@@ -76,5 +76,3 @@ gui = gr.Interface(
 
 app = FastAPI(title="Qwen3.5 4B AI Assistant")
 app = gr.mount_gradio_app(app, gui, path="/")
-
-# Run from the repo root:  uvicorn app.main:app --reload
