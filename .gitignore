@@ -227,3 +227,4 @@ __pycache__/
 .gradio/
 venv/
 .env
+.txt
